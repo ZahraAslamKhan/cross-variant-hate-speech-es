@@ -1,0 +1,31 @@
+% Exp A
+\begin{tabular}{lccc}\hline Model & Ours & 95\% CI & Paper \\ \hline
+BETO & 73.1 $\pm$ 1.4 & [69.3, 76.8] & 73.1 \\
+TF-IDF & 73.4 & [69.6, 76.8] & -- \\
+mBERT & 71.2 $\pm$ 1.0 & [67.3, 75.0] & 69.6 \\
+\hline\end{tabular}
+
+% Exp M (misogyny, MisoCorpus-2020)
+\begin{tabular}{lccc}\hline Model & Ours & 95\% CI & Paper \\ \hline
+BETO & 91.6 $\pm$ 0.4 & [90.5, 92.6] & 84.9 \\
+TF-IDF & 87.3 & [86.0, 88.7] & -- \\
+mBERT & 89.1 $\pm$ 0.4 & [87.8, 90.3] & 74.4 \\
+\hline\end{tabular}
+
+% Exp B (BETO)
+\begin{tabular}{lccc}\hline Source $\rightarrow$ Target & Ours & 95\% CI & Paper \\ \hline
+Europe $\rightarrow$ Europe & 58.3 $\pm$ 2.1 & [51.8, 64.4] & 69.6 \\
+Europe $\rightarrow$ LatAm & 63.2 $\pm$ 2.1 & [56.6, 69.5] & 64.9 \\
+LatAm $\rightarrow$ Europe & 55.6 $\pm$ 2.0 & [49.7, 61.7] & 62.8 \\
+LatAm $\rightarrow$ LatAm & 72.9 $\pm$ 2.7 & [67.1, 78.3] & 73.3 \\
+\hline\end{tabular}
+
+% Novelty 1 (Europe + k, LatAm test)
+\begin{tabular}{lccc}\hline $k$ & + LatAm & + Europe (control) & Gap closed \\ \hline
+0 & 63.2 $\pm$ 2.1 & 63.2 $\pm$ 2.1 & 0\% / 0\% \\
+50 & 66.8 $\pm$ 2.5 & 66.2 $\pm$ 1.1 & 37\% / 31\% \\
+100 & 68.3 $\pm$ 3.6 & 66.2 $\pm$ 1.8 & 52\% / 31\% \\
+150 & 68.9 $\pm$ 1.9 & 65.5 $\pm$ 2.7 & 58\% / 23\% \\
+200 & 71.9 $\pm$ 1.8 & 65.9 $\pm$ 2.8 & 90\% / 28\% \\
+250 & 71.4 $\pm$ 5.2 & 66.1 $\pm$ 1.7 & 84\% / 30\% \\
+\hline\end{tabular}
